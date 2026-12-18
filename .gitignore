@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+.pytest_cache/
+.coverage
+museum_final_checkpoint.json
+*.zip
